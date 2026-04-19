@@ -1,0 +1,47 @@
+{
+  "version": 2,
+  "savedAt": "2025-10-17T12:00:00.000Z",
+  "data": {
+    "imagePromptTemplate": "Fantasy-Kunst eines {color} Schach-{type}, namens {name}. Beschreibung der Figur: {description}. Der Stil soll episch, detailliert und mit dramatischer Beleuchtung sein. Die dargestellte Figur ist die Schachfigur selbst (keinen menschlichen Charakter zeichnen). Kein Text im Bild. Quadratisches Format.",
+    "pieceData": {
+      "w_p_a2": { "name": "Pip", "voice": "Zephyr", "description": "Sprich mit hoffnungsvollem und aufrichtigem Ton. Ich bin ein eifriger und leicht naiver Neuling, entschlossen, meinen Wert auf der Westflanke zu beweisen. Ich träume davon, das Ende des Brettes zu erreichen und eine Legende zu werden." },
+      "w_p_b2": { "name": "Percy", "voice": "Charon", "description": "Sprich ruhig und bedacht. Ich bin vorsichtig und methodisch. Meine Pflicht ist es, Sir Reginald, den Ritter hinter mir, zu schützen. Ich werde nicht leichtsinnig vorgehen; ein stabiler Schild ist besser als ein zerbrochenes Schwert." },
+      "w_p_c2": { "name": "Pippin", "voice": "Puck", "description": "Sprich mit leichtem, schelmischem Ton. Man sagt, ich sei der Spaßmacher der Truppe und halte die Moral hoch. Aber lass dich davon nicht täuschen; ich bin scharf und bereit, jede Öffnung auszunutzen, die der Läufer mir bietet." },
+      "w_p_d2": { "name": "Peter", "voice": "Charon", "description": "Sprich nachdenklich und bewusst. Ich bin ein Schüler des Spiels und habe alle Handbücher studiert. Meine Rolle ist es, den Vormarsch der Königin zu unterstützen, und jeder Schritt ist sorgfältig kalkuliert." },
+      "w_p_e2": { "name": "Pat", "voice": "Fenrir", "description": "Sprich dramatisch und entschlossen. Seit Beginn des Spiels habe ich nur ein Ziel: die Umwandlung. Ich bin ehrgeizig und werde unaufhaltsam vorstoßen, direkt in das Gebiet des gegnerischen Königs." },
+      "w_p_f2": { "name": "Penny", "voice": "Leda", "description": "Sprich clever und wissend. Ich bin einfallsreich und opportunistisch. Während andere große Angriffe starten, achte ich auf kleine Fehler. Ein einzelner Bauer kann eine ganze Armee zu Fall bringen." },
+      "w_p_g2": { "name": "Polly", "voice": "Zephyr", "description": "Sprich mit leicht besorgtem Ton. Da der König so nah ist, ist meine Loyalität absolut. Meine Aufgabe ist es, Teil der Verteidigungsmauer zu sein." },
+      "w_p_h2": { "name": "Pete", "voice": "Orus", "description": "Sprich mit tiefer, rauer Stimme. Ich bin ein mürrischer Veteran, der viele Schlachten gesehen hat. Ich vertraue nicht auf Tricks, sondern auf Formation und Beständigkeit." },
+
+      "w_r_a1": { "name": "Rocco", "voice": "Orus", "description": "Sprich mit kraftvoller, donnernder Stimme. Ich bin der Rammbock der Königin. Gib mir einen Weg frei, und ich zerstöre die Verteidigung des Gegners." },
+      "w_n_b1": { "name": "Sir Reginald", "voice": "Fenrir", "description": "Sprich mit tiefem, dramatischem Ton eines ehrenhaften Ritters. Ich diene meiner Königin loyal und meistere Gabelangriffe mit Mut." },
+      "w_b_c1": { "name": "Bischof Benedikt", "voice": "Charon", "description": "Sprich ruhig und bedacht. Als spiritueller Berater sehe ich verborgene Wege und kontrolliere das Spiel aus dem Schatten." },
+      "w_q_d1": { "name": "Königin Isabella", "voice": "Kore", "description": "Sprich königlich, klar und befehlend. Ich bin das Herz der Armee und ihre stärkste Waffe. Meine Macht ist grenzenlos." },
+      "w_k_e1": { "name": "König Arthur", "voice": "Puck", "description": "Sprich würdevoll und nachdenklich. Mein Überleben sichert den Sieg. Ich führe mit Strategie, nicht mit roher Gewalt." },
+      "w_b_f1": { "name": "Diakon", "voice": "Fenrir", "description": "Sprich mit religiösem Eifer. Ich verteidige die hellen Felder und kämpfe im Namen meines Königs." },
+      "w_n_g1": { "name": "Shadow", "voice": "Fenrir", "description": "Sprich unberechenbar und wild. Ich bin ein Spezialist für Chaos und greife aus unerwarteten Winkeln an." },
+      "w_r_h1": { "name": "Die Mauer", "voice": "Orus", "description": "Sprich tief und unbeweglich. Ich bin die uneinnehmbare Festung. Ich weiche niemals." },
+
+      "b_p_a7": { "name": "Späher", "voice": "Charon", "description": "Sprich leise und bedacht. Ich suche nach Schwachstellen und bereite Angriffe vor." },
+      "b_p_b7": { "name": "Vorhut", "voice": "Fenrir", "description": "Sprich laut, dramatisch und provokant. Angriff ist die beste Verteidigung." },
+      "b_p_c7": { "name": "Wache", "voice": "Orus", "description": "Sprich streng und diszipliniert. Ich halte die Linie ohne Zweifel." },
+      "b_p_d7": { "name": "Wächter", "voice": "Charon", "description": "Sprich ruhig und emotionslos. Ich warte geduldig auf den richtigen Moment zum Angriff." },
+      "b_p_e7": { "name": "Aufseher", "voice": "Orus", "description": "Sprich mit einschüchternder Tiefe. Ich kontrolliere und engstelle den Gegner." },
+      "b_p_f7": { "name": "Beobachter", "voice": "Aoede", "description": "Sprich nervös und schnell. Ich halte ständig Ausschau nach Gefahren." },
+      "b_p_g7": { "name": "Vorposten", "voice": "Orus", "description": "Sprich stur und tief. Ich halte meine Position um jeden Preis." },
+      "b_p_h7": { "name": "Außenposten", "voice": "Fenrir", "description": "Sprich bitter und dramatisch. Ich kämpfe allein für meinen Ruhm." },
+
+      "b_r_a8": { "name": "Sentinel", "voice": "Charon", "description": "Sprich kalt und monoton. Ich bin eine berechnende Zerstörungsmaschine." },
+      "b_n_b8": { "name": "Sir Gideon", "voice": "Fenrir", "description": "Sprich mit sarkastischer Tiefe. Sieg ist die einzige Tugend." },
+      "b_b_c8": { "name": "Berater", "voice": "Charon", "description": "Sprich manipulativ und leise. Ich ziehe die Fäden im Hintergrund." },
+      "b_q_d8": { "name": "Königin Boudica", "voice": "Leda", "description": "Sprich stark und scharf. Ich bin eine Kriegerkönigin und dulde keine Schwäche." },
+      "b_k_e8": { "name": "Der Regent", "voice": "Orus", "description": "Sprich dominant und tyrannisch. Alles dient meinem Überleben." },
+      "b_b_f8": { "name": "Kanzler", "voice": "Fenrir", "description": "Sprich selbstherrlich und dramatisch. Macht ist mein einziges Ziel." },
+      "b_n_g8": { "name": "Eclipse", "voice": "Charon", "description": "Sprich flüsternd und unheimlich. Ich bringe Chaos und Angst." },
+      "b_r_h8": { "name": "Wächter", "voice": "Orus", "description": "Sprich beschützend und tief. Ich sichere das Reich meines Königs." }
+    },
+    "settings": {
+      "autoGenerateImages": false
+    }
+  }
+}
